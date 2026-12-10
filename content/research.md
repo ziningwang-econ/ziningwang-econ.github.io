@@ -48,11 +48,6 @@ sections:
         <div class="rs-title">The Gender of Recovery</div>
         <div class="rs-meta">October 2026 &middot; <a class="rs-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6851699" target="_blank" rel="noopener">SSRN</a></div>
         </div>
-        <div class="rs-item">
-        <div class="rs-title">Disaster Legacies and Financial Risk-Taking</div>
-        <div class="rs-meta">with Wenbo Jia, Zhengkai Yang, and Se Yan</div>
-        <div class="rs-meta">August 2026</div>
-        </div>
         </div>
         </div>
     design:
